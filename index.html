@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bandi Sivanagu | Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #0b0b0b;
+      color: #e5e5e5;
+      line-height: 1.6;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      height: 100vh;
+      background: linear-gradient(135deg, #000000, #b00020);
+      color: #e5e5e5;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 2rem;
+    }
+
+    .profile-img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #ff1744;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 0 30px rgba(255, 23, 68, 0.6);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .profile-img:hover {
+      transform: scale(1.08);
+      box-shadow: 0 0 45px rgba(255, 23, 68, 0.9);
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 600;
+    }
+
+    .hero p {
+      margin: 0.8rem 0;
+      font-size: 1.1rem;
+    }
+
+    .hero .btn {
+      margin-top: 1.5rem;
+      padding: 0.8rem 2rem;
+      background: #ff1744;
+      color: #e5e5e5;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .hero .btn:hover {
+      background: #d50000;
+      transform: scale(1.05);
+    }
+
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 4rem 1.5rem;
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 2rem;
+      font-size: 2rem;
+      color: #ff1744;
+    }
+
+    .about p {
+      text-align: center;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .skills-grid, .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.8rem;
+    }
+
+    .skill-card,
+    .project-card,
+    .education li {
+      background: #111;
+      padding: 1.5rem;
+      border-radius: 14px;
+      box-shadow: 0 10px 30px rgba(255, 23, 68, 0.15);
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .skill-card:hover,
+    .project-card:hover,
+    .education li:hover {
+      transform: translateY(-10px) scale(1.02);
+      box-shadow: 0 15px 40px rgba(255, 23, 68, 0.35);
+    }
+
+    .education ul {
+      list-style: none;
+    }
+
+    footer {
+      background: #000;
+      color: #ff1744;
+      text-align: center;
+      padding: 1.5rem;
+    }
+
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+    <img src="profile.jpg" alt="Bandi Sivanagu" class="profile-img" />
+    <h1>Bandi Sivanagu</h1>
+    <p>Entry-Level Software Engineer | IT Undergraduate</p>
+    <p>Vijayawada, India</p>
+    <a href="#projects" class="btn">View My Work</a>
+  </header>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <h2>About Me</h2>
+    <p>
+      Motivated and detail-oriented Information Technology undergraduate seeking an entry-level Software Engineer role.
+      I have a strong foundation in programming, web technologies, and emerging fields such as Artificial Intelligence.
+      I enjoy building real-world applications and continuously improving my skills.
+    </p>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card"><strong>Programming:</strong> Python, C, Core Java</div>
+      <div class="skill-card"><strong>Frontend:</strong> HTML5, CSS3, JavaScript, React.js</div>
+      <div class="skill-card"><strong>Backend & DB:</strong> DBMS, MongoDB</div>
+      <div class="skill-card"><strong>Emerging Tech:</strong> Artificial Intelligence (Foundational)</div>
+      <div class="skill-card"><strong>Tools:</strong> Visual Studio Code</div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <h3>House Hunt – Online Rental Platform (Internship Project)</h3>
+        <p><strong>Tech:</strong> HTML, CSS, JavaScript, React.js, MongoDB</p>
+        <p>
+          Designed and developed a scalable, user-centric house rental web application.
+          Implemented role-based access for renters and landlords.
+          Developed advanced search, booking, and communication features.
+          Followed modular and secure architecture practices.
+        </p>
+      </div>
+
+      <div class="project-card">
+        <h3>School Automation Management System (Academic Project)</h3>
+        <p><strong>Tech:</strong> HTML, CSS, JavaScript, React.js</p>
+        <p>
+          Developed a web-based attendance management system to replace manual record-keeping.
+          Enabled teachers to mark and manage attendance digitally.
+          Implemented date-wise, class-wise, and student-wise filtering.
+          Generated downloadable attendance reports.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="education" id="education">
+    <h2>Education</h2>
+    <ul>
+      <li><strong>B.Tech – Information Technology</strong><br>
+          Seshadri Rao Gudlavalleru Engineering College<br>
+          CGPA: 8.63 (Pursuing)</li>
+      <li><strong>Intermediate</strong><br>Sri Chaitanya Junior College, Guntur<br>92.5%</li>
+      <li><strong>SSC (X)</strong><br>A.P. Model School, Pallegunta<br>86.1%</li>
+    </ul>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p style="text-align:center;">
+      📧 sivanagubandi@gmail.com | 📞 +91 85230 81521
+    </p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Bandi Sivanagu | Portfolio Website</p>
+  </footer>
+
+</body>
+</html>
